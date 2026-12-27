@@ -57,7 +57,7 @@ function CustomerDashboard() {
             </div>
             <div style={{ display: "flex", gap: 10 }}>
               <Link to="/customer/products" className="primary-btn">
-                Browse Products
+                Browse Product
               </Link>
               <Link to="/customer/cart" className="secondary-btn">
                 View Cart ({count})
